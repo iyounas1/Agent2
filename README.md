@@ -1,8 +1,8 @@
-- 👋 Hi, I’m @iyounas1
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
+- 👋 Hi, I’m @iyounas
+- 👀 I’m interested in vibe coding
+- 🌱 I’m currently learning ai automation, creating agents
+- 💞️ I’m looking to collaborate on power apps & automate workflow projects
+- 📫 How to reach me iyounas@linkedin.com
 
 <!---
 iyounas1/iyounas1 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
